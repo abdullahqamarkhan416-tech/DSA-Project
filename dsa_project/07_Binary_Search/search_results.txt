@@ -1,0 +1,14 @@
+=== Binary Search Results ===
+Sorted File    : dsa_project/04_Merge_Sort/sorted_salaries_merge.csv
+Search Column  : salary_in_usd
+Total Records  : 151445
+
+Target: 15000    | FOUND     | Index: 3      | Range: [0..3] | Matches: 4     | Time: 30.565 us | Sample: 2022,MI,FT,Business Intelligence Developer,15000,USD,15000,GH,100,GH,M
+Target: 145400   | FOUND     | Index: 75111  | Range: [75100..75129] | Matches: 30    | Time: 3.518 us | Sample: 2025,SE,FT,Data Scientist,145400,USD,145400,US,0,US,M
+Target: 230000   | FOUND     | Index: 128964 | Range: [128862..129561] | Matches: 700   | Time: 2.709 us | Sample: 2025,SE,FT,Manager,230000,USD,230000,US,0,US,M
+Target: 800000   | FOUND     | Index: 151442 | Range: [151442..151444] | Matches: 3     | Time: 2.339 us | Sample: 2025,SE,FT,Architect,800000,USD,800000,US,0,US,M
+Target: 999999   | NOT FOUND | Matches: 0     | Time: 0.849 us
+
+File Read Time                 : 497.359 ms
+Binary Search Time (all 5)    : 0.0403 ms (40.29 us)
+Total Time (incl. file read)   : 510.178 ms (0.510 s)

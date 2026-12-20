@@ -1,0 +1,17 @@
+=== Binary Search Tree (BST) Search Results ===
+Input File       : dsa_project/dataset/salaries.csv
+Search Column    : salary_in_usd
+Records Inserted : 151445
+Unique BST Nodes : 13580
+BST Height       : 31
+
+Target: 15000    | FOUND     | Matches: 4     | Time: 12.125 us | Sample: 2022,MI,FT,Business Intelligence Developer,15000,USD,15000,GH,100,GH,M
+Target: 145400   | FOUND     | Matches: 30    | Time: 0.461 us | Sample: 2025,SE,FT,Data Scientist,145400,USD,145400,US,0,US,M
+Target: 230000   | FOUND     | Matches: 700   | Time: 0.520 us | Sample: 2025,SE,FT,Manager,230000,USD,230000,US,0,US,M
+Target: 800000   | FOUND     | Matches: 3     | Time: 0.410 us | Sample: 2025,SE,FT,Architect,800000,USD,800000,US,0,US,M
+Target: 999999   | NOT FOUND | Matches: 0     | Time: 0.510 us
+
+File Read Time                 : 475.968 ms
+BST Build Time                 : 26.211 ms
+BST Search Time (all 5)       : 0.0165 ms (16.52 us)
+Total Time (read+build+search) : 504.377 ms (0.504 s)

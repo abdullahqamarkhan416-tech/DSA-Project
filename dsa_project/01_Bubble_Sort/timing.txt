@@ -1,0 +1,11 @@
+=== Bubble Sort Results ===
+Input File     : dsa_project/dataset/salaries.csv
+Output File    : dsa_project/01_Bubble_Sort/sorted_salaries_bubble.csv
+Sort Column    : salary_in_usd
+Records Sorted : 151445
+Min Salary USD : 15000
+Max Salary USD : 800000
+Read Time      : 474.029 ms
+Sort Time      : 73082.561 ms (73.083 s)
+Write Time     : 75.309 ms
+Total Time     : 73654.047 ms (73.654 s)

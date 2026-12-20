@@ -1,0 +1,11 @@
+=== Selection Sort Results ===
+Input File     : dsa_project/dataset/salaries.csv
+Output File    : dsa_project/02_Selection_Sort/sorted_salaries_selection.csv
+Sort Column    : salary_in_usd
+Records Sorted : 151445
+Min Salary USD : 15000
+Max Salary USD : 800000
+Read Time      : 443.139 ms
+Sort Time      : 15477.944 ms (15.478 s)
+Write Time     : 75.045 ms
+Total Time     : 16006.974 ms (16.007 s)
